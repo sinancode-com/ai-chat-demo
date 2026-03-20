@@ -220,7 +220,6 @@ export default function Home() {
 
           try {
             const parsed = JSON.parse(data);
-            console.log("[前端收到]", parsed);
             if (parsed.type === "thinking") {
               thinking += parsed.text;
             } else if (parsed.type === "content") {

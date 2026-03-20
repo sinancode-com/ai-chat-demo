@@ -73,8 +73,6 @@ export async function POST(req: NextRequest) {
           const delta = parsed.choices?.[0]?.delta;
           if (!delta) continue;
 
-          console.log("[上游 delta]", JSON.stringify(delta));
-
           // 思考内容：reasoning（OpenRouter）或 reasoning_content（DeepSeek 原生）
           const thinking = delta.reasoning || delta.reasoning_content;
           if (thinking) {
